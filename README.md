@@ -255,4 +255,4 @@ The integration talks to the grill's control board over one of two transports. B
 
 ## License
 
-MIT © [Emkraan](https://github.com/Emkraan)
+Apache License 2.0 © [Emkraan](https://github.com/Emkraan), see [LICENSE](LICENSE) and [NOTICE](NOTICE).
